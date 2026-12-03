@@ -11,3 +11,7 @@ function calculateAverage(data) {
     return total / data.length;
 }
 
+function findTopStudent(data) {
+    return data.reduce((top, student) => student.score > top.score ? student : top, data[0]).name;
+}
+
